@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jungle Strike Run</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="960" height="540" aria-label="Retro side scroller game"></canvas>
+    <div class="touch" aria-hidden="true">
+      <button data-key="a">◀</button>
+      <button data-key="d">▶</button>
+      <button data-key="w">▲</button>
+      <button data-key="j">FIRE</button>
+    </div>
+    <p class="hint">Move: ← → / A D · Jump: Space/W/↑ · Shoot: J/Z · Pause: P · Start: Enter</p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
