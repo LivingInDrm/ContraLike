@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+html,body { margin:0; height:100%; background:#090b10; font-family: 'Courier New', monospace; }
+.wrap { min-height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:10px; }
+#game { width:min(96vw, 1280px); image-rendering: pixelated; image-rendering: crisp-edges; border:3px solid #3a3f4f; box-shadow:0 0 24px #000; background:#000; }
+.hint { color:#cfd6ee; margin:0; opacity:.85; font-size:14px; text-align:center; }
+.touch{display:none;gap:8px;flex-wrap:wrap;justify-content:center}
+.touch button{background:#1d2430;color:#e9eefc;border:1px solid #46516e;border-radius:6px;padding:10px 14px;font-weight:700}
+@media (max-width: 920px){.touch{display:flex}}
